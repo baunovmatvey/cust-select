@@ -1,0 +1,92 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Rubik', sans-serif;
+            padding: 20px;
+            background-color: #f8f9fa;
+        }
+
+        .custom-select {
+            position: relative;
+            width: 200px;
+        }
+
+        .select-header {
+            border: 2px solid #222B551F;
+            border-radius: 8px;
+            height: 40px;
+            font: 14px 'Rubik';
+            color: #222B55;
+            padding: 6px 10px;
+            background: white;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            transition: border-color 0.2s ease;
+        }
+
+        .select-header.open {
+            border-color: #415DE87A;
+        }
+
+        .select-header svg {
+            transition: transform 0.3s ease;
+        }
+
+        .select-header.open svg {
+            transform: rotate(180deg);
+        }
+
+        .options-container {
+            position: absolute;
+            top: 100%;
+            left: 0;
+            right: 0;
+            background: white;
+            border: 2px solid #222B551F;
+            border-top: none;
+            border-radius: 0 0 8px 8px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            z-index: 1000;
+        }
+
+        .options-container.open {
+            max-height: 200px;
+            border-color: #415DE87A;
+            overflow: auto;
+        }
+        .options-container::-webkit-scrollbar {
+            width: 6px;
+        }
+        .options-container::-webkit-scrollbar-track {
+            background: #415DE87A;
+            border-radius: 3px;
+            margin: 4px 0;
+        }
+        .options-container::-webkit-scrollbar-trumb {
+            background: #415DE87A;
+            border-radius: 3px;
+            border: 1px solid #FFFFFF;
+        }
+        .option {
+            padding: 10px 12px;
+            cursor: pointer;
+            font: 14px 'Rubik';
+            color: #222B55;
+            transition: background-color 0.2s ease;
+        }
+
+        .option:hover {
+            background-color: #F5F8FF;
+        }
+
+        .option.selected {
+            background-color: #415DE81F;
+        }
